@@ -36,3 +36,7 @@ Note: This section is for stages 2 and beyond.
 ## Git remote origin
 origin	https://git.codecrafters.io/47be5883ef42f751 (fetch)
 origin	https://git.codecrafters.io/47be5883ef42f751 (push)
+```sh
+git remote set-url origin https://git.codecrafters.io/47be5883ef42f751
+git remote set-url origin git@github.com:Finc8888/codecrafters-claude-code-go.git
+```
