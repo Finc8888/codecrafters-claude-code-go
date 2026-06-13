@@ -14,7 +14,7 @@ calling, agent loop, and how to integrate multiple tools into an AI assistant.
 **Note**: If you're viewing this repo on GitHub, head over to
 [codecrafters.io](https://codecrafters.io) to try the challenge.
 
-# Passing the first stage
+## Passing the first stage
 
 The entry point for your `claude-code` implementation is in `app/main.go`. Study
 and uncomment the relevant code, and submit to pass the first stage:
@@ -23,7 +23,7 @@ and uncomment the relevant code, and submit to pass the first stage:
 codecrafters submit
 ```
 
-# Stage 2 & beyond
+## Stage 2 & beyond
 
 Note: This section is for stages 2 and beyond.
 
@@ -32,3 +32,7 @@ Note: This section is for stages 2 and beyond.
    `app/main.go`.
 3. Run `codecrafters submit` to submit your solution to CodeCrafters. Test
    output will be streamed to your terminal.
+
+## Git remote origin
+origin	https://git.codecrafters.io/47be5883ef42f751 (fetch)
+origin	https://git.codecrafters.io/47be5883ef42f751 (push)
